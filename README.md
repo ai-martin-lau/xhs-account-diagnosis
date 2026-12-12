@@ -8,7 +8,7 @@
 
 能读文件、能跑命令的 AI 命令行工具都能用：Claude Code、Codex CLI、Gemini CLI
 
-[出品：增和科技](https://addsum.top/cn/)
+[出品：增和科技](https://addsumtech.com/cn/)
 
 </div>
 
@@ -134,7 +134,7 @@ scripts/build_pdf.mjs        Markdown 转出版级 PDF（无头 Chrome 打印）
 
 [MIT](LICENSE)
 
-由[增和科技 Addsum](https://addsum.top/cn/) 出品。我们的其他开源项目：[slide-maker](https://github.com/addsumtech/slides_maker)（AI 生成原生可编辑的 PPT）、[x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown)（拆解 X 账号的起号过程）。
+由[增和科技 Addsum](https://addsumtech.com/cn/) 出品。我们的其他开源项目：[slide-maker](https://github.com/addsumtech/slides_maker)（AI 生成原生可编辑的 PPT）、[x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown)（拆解 X 账号的起号过程）。
 
 ## Star 趋势
 

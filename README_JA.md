@@ -8,7 +8,7 @@
 
 ファイルを読みコマンドを実行できる AI コマンドラインツールならどれでも動きます：Claude Code、Codex CLI、Gemini CLI
 
-[制作：Addsum](https://addsum.top/)
+[制作：Addsum](https://addsumtech.com/)
 
 </div>
 
@@ -136,7 +136,7 @@ scripts/build_pdf.mjs        Markdown を印刷品質の PDF に変換（ヘッ�
 
 [MIT](LICENSE)
 
-制作：[Addsum](https://addsum.top/)。ほかのオープンソース：[slide-maker](https://github.com/addsumtech/slides_maker)（AI がそのまま編集できる PowerPoint を生成）、[x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown)（X アカウントの成長過程を分解）。
+制作：[Addsum](https://addsumtech.com/)。ほかのオープンソース：[slide-maker](https://github.com/addsumtech/slides_maker)（AI がそのまま編集できる PowerPoint を生成）、[x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown)（X アカウントの成長過程を分解）。
 
 ## スター推移
 

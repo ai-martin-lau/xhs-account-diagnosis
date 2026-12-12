@@ -8,7 +8,7 @@
 
 Works with any AI command-line agent that can read files and run commands: Claude Code, Codex CLI, Gemini CLI
 
-[Made by Addsum](https://addsum.top/)
+[Made by Addsum](https://addsumtech.com/)
 
 </div>
 
@@ -136,7 +136,7 @@ The report is operational advice, not a promise of results. Follow Xiaohongshu's
 
 [MIT](LICENSE)
 
-Made by [Addsum](https://addsum.top/). More open source from us: [slide-maker](https://github.com/addsumtech/slides_maker) (AI-generated, natively editable PowerPoint) and [x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown) (reconstruct how any X account grew).
+Made by [Addsum](https://addsumtech.com/). More open source from us: [slide-maker](https://github.com/addsumtech/slides_maker) (AI-generated, natively editable PowerPoint) and [x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown) (reconstruct how any X account grew).
 
 ## Star History
 

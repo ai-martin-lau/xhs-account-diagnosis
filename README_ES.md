@@ -8,7 +8,7 @@
 
 Funciona con cualquier agente de IA de línea de comandos que pueda leer archivos y ejecutar comandos: Claude Code, Codex CLI, Gemini CLI
 
-[Hecho por Addsum](https://addsum.top/)
+[Hecho por Addsum](https://addsumtech.com/)
 
 </div>
 
@@ -136,7 +136,7 @@ El informe es asesoramiento operativo, no una promesa de resultados. Respeta las
 
 [MIT](LICENSE)
 
-Hecho por [Addsum](https://addsum.top/). Más código abierto nuestro: [slide-maker](https://github.com/addsumtech/slides_maker) (PowerPoint editable generado con IA) y [x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown) (reconstruye cómo creció cualquier cuenta de X).
+Hecho por [Addsum](https://addsumtech.com/). Más código abierto nuestro: [slide-maker](https://github.com/addsumtech/slides_maker) (PowerPoint editable generado con IA) y [x-account-teardown](https://github.com/ai-martin-lau/x-account-teardown) (reconstruye cómo creció cualquier cuenta de X).
 
 ## Historial de estrellas
 
